@@ -6,7 +6,7 @@
 
 | Etapa | Semanas | Resultado | Estado |
 |---|---|---|---|
-| 0. Preparación | 1-2 | Propuesta aprobada y entorno listo | Pendiente |
+| 0. Preparación | 1-2 | Propuesta aprobada y entorno listo | En curso |
 | 1. Cadenas finitas | 3-6 | Capítulo 2 y cálculo exacto de mezcla | Pendiente |
 | 2. MCMC y espacios generales | 7-10 | Capítulo 3 y algoritmos validados | Pendiente |
 | 3. Caso de referencia | 11-13 | Capítulo 4: teoría frente a diagnósticos | Pendiente |
@@ -19,7 +19,7 @@
 - [ ] Encontrar director o directora y acordar el alcance
 - [ ] Consultar las normas de la universidad: extensión, formato, plazos y uso de IA
 - [ ] Elegir el formato de la memoria (se sugiere LaTeX)
-- [ ] Crear el entorno de Python y el repositorio Git
+- [x] Crear el entorno de Python y el repositorio Git
 - [ ] Comprobar la bibliografía inicial
 
 **Se cierra cuando:** la dirección aprueba la pregunta central y el índice.
