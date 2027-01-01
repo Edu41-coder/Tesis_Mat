@@ -73,6 +73,7 @@ memoria/       texto de la tesis
 
 ## Entorno y repositorio
 
-- Python 3.12 en `~/.venvs/tesis_mat`, fuera de OneDrive. Ejecutar con `~/.venvs/tesis_mat/Scripts/python.exe`.
+- Carpeta de trabajo: `C:\Users\<usuario>\Tesis_Mat`, fuera de OneDrive por falta de espacio. Las copias se hacen con Git.
+- Python 3.12 en `.venv`, dentro del proyecto y excluido de Git. Ejecutar con `.venv/Scripts/python.exe`.
 - Dependencias directas, con versión fija, en `requirements.txt`. Actualizarlo al añadir un paquete.
 - Remoto público: https://github.com/Edu41-coder/Tesis_Mat. No subir datos personales, credenciales ni datos sin licencia para redistribuirse.

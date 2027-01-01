@@ -7,10 +7,9 @@ Tesis de grado en Matemáticas (en desarrollo) sobre cotas teóricas y diagnóst
 
 ## Instalación en Windows
 
-Requiere Python 3.12. El entorno se crea fuera de OneDrive para no sincronizar miles de ficheros.
+Requiere Python 3.12. Ejecutar desde la carpeta del proyecto:
 
 ```powershell
-py -3.12 -m venv "$HOME\.venvs\tesis_mat"
-& "$HOME\.venvs\tesis_mat\Scripts\Activate.ps1"
-python -m pip install -r requirements.txt
+py -3.12 -m venv .venv
+.venv\Scripts\python.exe -m pip install -r requirements.txt
 ```
